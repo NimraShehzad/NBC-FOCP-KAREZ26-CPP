@@ -29,7 +29,3 @@ Compile in **Dev-C++** or via terminal:
 g++ -std=c++17 KAREZ_600838.CPP -o KAREZ_600838
 ./KAREZ_600838
 ```
-
-```bash
-g++ -std=c++17 KAREZ_600838.cpp -o KAREZ_600838
-./KAREZ_600838
